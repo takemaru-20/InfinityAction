@@ -90,3 +90,27 @@ struct EnemyCanData
 	int interval;
 	int animTimer;
 };
+
+//Grassland////////
+
+#define ENEMY_GRASSLAND_MAX			(1)    //最大出現数
+#define ENEMY_GRASSLAND_RADIUS		(20.0f)	 //半径	 
+#define ENEMY_GRASSLAND_WIDTH		(36.0f)	 //横幅
+#define ENEMY_GRASSLAND_HEIGHT		(36.0f)  //縦幅
+
+struct EnemyGrasslandData
+{
+	int handle;
+	VECTOR pos;
+	VECTOR move;
+	bool active;
+	bool isMoveChange;
+	int timer;
+	const EnemyParameter* param;
+
+	int frameNum;
+	float frameWidth;
+	float frameHeight;
+	int interval;
+	int animTimer;
+};

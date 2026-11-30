@@ -141,6 +141,7 @@
     <ClCompile Include="Source\Bullet\EnemyBullet.cpp" />
     <ClCompile Include="Source\Camera\Camara.cpp" />
     <ClCompile Include="Source\Collision\Collision.cpp" />
+    <ClCompile Include="Source\Enemy\BOSS\Grassland.cpp" />
     <ClCompile Include="Source\Enemy\Canthrowing.cpp" />
     <ClCompile Include="Source\Enemy\Enemy.cpp" />
     <ClCompile Include="Source\Enemy\Nyanone .cpp" />
@@ -169,6 +170,7 @@
     <ClInclude Include="Source\Camera\Camera.h" />
     <ClInclude Include="Source\Collision\Collision.h" />
     <ClInclude Include="Source\Collision\CollisionParameter.h" />
+    <ClInclude Include="Source\Enemy\BOSS\Grassland.h" />
     <ClInclude Include="Source\Enemy\Canthrowing.h" />
     <ClInclude Include="Source\Enemy\Enemy.h" />
     <ClInclude Include="Source\Enemy\Enemyparameter.h" />

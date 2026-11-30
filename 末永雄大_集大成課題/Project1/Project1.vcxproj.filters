@@ -52,6 +52,9 @@
     <Filter Include="Source\SoundManager">
       <UniqueIdentifier>{25d12915-ac3a-465a-85bd-91b0cf0ec5b2}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source\Eneny\BOSS">
+      <UniqueIdentifier>{8c840b43-79dc-4727-acae-27bab64019e6}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Source\Main.cpp">
@@ -122,6 +125,9 @@
     </ClCompile>
     <ClCompile Include="Source\Sound\SoundManager.cpp">
       <Filter>Source\SoundManager</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\BOSS\Grassland.cpp">
+      <Filter>Source\Eneny\BOSS</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -208,6 +214,9 @@
     </ClInclude>
     <ClInclude Include="Source\Sound\SoundManager.h">
       <Filter>Source\SoundManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\BOSS\Grassland.h">
+      <Filter>Source\Eneny\BOSS</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

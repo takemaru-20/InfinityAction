@@ -13,7 +13,8 @@ void LoadMapChipData()
 {
 	FILE* fp;
 	//if (fopen_s(&fp, "Data/Map/Map.bin", "rb") != 0) return;
-	if (fopen_s(&fp, "Data/Map/Map1.bin", "rb") != 0) return;
+	//if (fopen_s(&fp, "Data/Map/Map1.bin", "rb") != 0) return;
+	if (fopen_s(&fp, "Data/Map/Map2.bin", "rb") != 0) return;
 
 	for (int i = 0; i < MAP_CHIP_Y_NUM; i++)
 	{
@@ -56,6 +57,13 @@ void CreateMap()
 
 			// Can配置
 			if (type == CAN_SPAWN)
+			{
+				SpawnCan(pos.x, pos.y);
+				continue;
+			}
+
+			// 草原BOSS配置
+			if (type == GRASSLAND_BOSS)
 			{
 				SpawnCan(pos.x, pos.y);
 				continue;
