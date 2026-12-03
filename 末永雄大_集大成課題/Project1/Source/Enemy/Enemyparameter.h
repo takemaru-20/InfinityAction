@@ -105,6 +105,7 @@ struct EnemyGrasslandData
 	VECTOR move;
 	bool active;
 	bool isMoveChange;
+	bool isRight;
 	int timer;
 	const EnemyParameter* param;
 

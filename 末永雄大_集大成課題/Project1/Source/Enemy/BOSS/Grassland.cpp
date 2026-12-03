@@ -124,7 +124,7 @@ bool CheckNyanoneFloor(float x, float y)
 
 void UpdateNyanone()
 {
-    EnemyNyanoneData* one = g_NyanoneData;
+    EnemyGrasslandData* one = g_GrasslandData;
 
     for (int i = 0; i < ENEMY_NYANONE_MAX; i++, one++)
     {
@@ -190,7 +190,7 @@ void DrawNyanone()
 {
     CameraData camera = GetCamera();
 
-    EnemyNyanoneData* one = g_NyanoneData;
+    EnemyGrasslandData* one = g_GrasslandData;
 
     one->animTimer++;
 
@@ -223,14 +223,14 @@ void DrawNyanone()
 
 void FinNyanone()
 {
-    DeleteGraph(g_NyanoneHandle);
+    DeleteGraph(g_GrasslandHandle);
 }
 
 void SpawnNyanone(float x, float y)
 {
     for (int i = 0; i < ENEMY_NYANONE_MAX; i++)
     {
-        EnemyNyanoneData* one = &g_NyanoneData[i];
+        EnemyGrasslandData* one = &g_GrasslandData[i];
 
         // 既に使われている
         if (one->active)
@@ -249,20 +249,20 @@ void SpawnNyanone(float x, float y)
         one->move.y = 0.0f;
         one->move.z = 0.0f;
 
-        one->handle = g_NyanoneHandle;
+        one->handle = g_GrasslandHandle;
 
         return;
     }
 }
 
-EnemyNyanoneData* GetNyanone()
+EnemyGrasslandData* GetNyanone()
 {
-    return g_NyanoneData;
+    return g_GrasslandData;
 }
 
 void OneHitPlayer(int index)
 {
-    EnemyNyanoneData* one = &g_NyanoneData[index];
+    EnemyGrasslandData* one = &g_GrasslandData[index];
 
     if (!one->active) return;
 
@@ -278,7 +278,7 @@ void OneHitPlayer(int index)
 
 void OneHitPlayerBullet(int index)
 {
-    EnemyNyanoneData* one = &g_NyanoneData[index];
+    EnemyGrasslandData* one = &g_GrasslandData[index];
 
     if (!one->active) return;
 
